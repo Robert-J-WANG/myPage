@@ -22,7 +22,7 @@ export default function ProjectsPage() {
     <div className="relative min-h-[calc(100vh-64px)] w-full pb-16">
       <header className="mx-auto w-full max-w-6xl px-6 pt-16 sm:px-8 sm:pt-20 lg:pt-24">
         <SectionEyebrow>Projects</SectionEyebrow>
-        <h1 className="mt-4 text-heading font-bold text-content">
+        <h1 className="mt-4 text-subheading font-bold text-content">
           More projects and frontend experiments.
         </h1>
         <p className="mt-5 max-w-3xl text-base leading-7 text-content">

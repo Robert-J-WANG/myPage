@@ -13,9 +13,8 @@ export default function FeaturedProjectsSection() {
     >
       <header className="max-w-4xl">
         <SectionEyebrow>Featured projects</SectionEyebrow>
-        <h2 className="mt-4 text-heading font-bold text-content">
-          Selected projects built around practical products and clear user
-          experiences.
+        <h2 className="mt-4 text-subheading font-bold text-content">
+          Projects I’ve built and deployed.
         </h2>
         <p className="mt-5 text-base leading-7 text-content">
           A selection of full-stack and frontend projects spanning responsive

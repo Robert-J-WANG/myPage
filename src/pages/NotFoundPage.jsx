@@ -6,7 +6,7 @@ export default function NotFoundPage() {
       <p className="text-sm font-bold uppercase tracking-[0.18em] text-accent">
         404
       </p>
-      <h1 className="text-heading font-bold text-content">
+      <h1 className="text-subheading font-bold text-content">
         Page not found
       </h1>
       <Link
