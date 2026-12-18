@@ -44,7 +44,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
         </div>
       </Link>
 
-      <div className="flex flex-wrap gap-4 border border-t-0 border-border-strong bg-surface px-5 py-4">
+      <div className="flex flex-wrap gap-6 border border-t-0 border-border-strong bg-surface px-5 py-4">
         <a
           href={project.liveUrl}
           target="_blank"
