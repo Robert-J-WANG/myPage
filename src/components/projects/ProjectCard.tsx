@@ -1,6 +1,10 @@
-import { Eye } from "lucide-react";
+import { Code2, ExternalLink, Eye } from "lucide-react";
 import { Link } from "react-router";
 
+import {
+  primaryLinkClass,
+  secondaryLinkClass,
+} from "@/components/projects/linkStyles";
 import type { Project } from "@/data/projects";
 
 type ProjectCardProps = {
@@ -13,9 +17,9 @@ export default function ProjectCard({ project }: ProjectCardProps) {
       <Link
         to={`/projects/${project.slug}`}
         aria-label={`View ${project.title} details`}
-        className="group grid aspect-[4/3] w-full max-w-[480px] grid-rows-[2fr_1fr] overflow-hidden rounded-t-xl border border-border-strong bg-surface focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent sm:h-[390px] sm:w-[520px] sm:max-w-none min-[68rem]:h-[360px] min-[68rem]:w-[480px]"
+        className="group grid w-full max-w-[480px] sm:grid-rows-[2fr_1fr] overflow-hidden rounded-t-xl border border-border-strong bg-surface focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent sm:h-[390px] sm:w-[520px] sm:max-w-none min-[68rem]:h-[360px] min-[68rem]:w-[480px]"
       >
-        <div className="relative min-h-0 overflow-hidden border-b border-border-strong bg-page">
+        <div className="relative aspect-[2/1] min-h-0 overflow-hidden border-b sm:aspect-auto border-border-strong bg-page">
           <img
             src={project.image}
             alt={`${project.title} interface preview`}
@@ -39,6 +43,30 @@ export default function ProjectCard({ project }: ProjectCardProps) {
           </p>
         </div>
       </Link>
+
+      <div className="flex flex-wrap gap-6 border border-t-0 border-border-strong bg-surface px-5 py-4">
+        <a
+          href={project.liveUrl}
+          target="_blank"
+          rel="noreferrer"
+          className={primaryLinkClass}
+        >
+          {project.details ? "Live site" : "Live demo"}
+          <ExternalLink aria-hidden="true" className="size-4" />
+        </a>
+
+        {project.repositoryUrl && (
+          <a
+            href={project.repositoryUrl}
+            target="_blank"
+            rel="noreferrer"
+            className={secondaryLinkClass}
+          >
+            <Code2 aria-hidden="true" className="size-4" />
+            GitHub
+          </a>
+        )}
+      </div>
     </article>
   );
 }
