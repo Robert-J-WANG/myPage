@@ -8,7 +8,7 @@ Personal portfolio website for presenting my profile, technical skills, and sele
 
 - Responsive homepage with About, Skills, and Featured Projects sections
 - Light and dark themes with the visitor's choice stored locally
-- Curated six-project collection with filtering and reusable project detail pages
+- Curated six-project collection with filtering, reusable project detail pages, and live and repository links on each project card
 - Rich UUcars and RoostMap case studies with engineering highlights and interface previews
 - Fixed animated background, profile animation, and typewriter introduction
 - Automatically optimized WebP images

@@ -1,4 +1,4 @@
-import { Eye } from "lucide-react";
+import { Code2, ExternalLink, Eye } from "lucide-react";
 import { Link } from "react-router";
 
 import type { Project } from "@/data/projects";
@@ -6,6 +6,9 @@ import type { Project } from "@/data/projects";
 type ProjectCardProps = {
   project: Project;
 };
+
+const externalLinkClass =
+  "inline-flex h-11 items-center gap-2 text-sm font-bold text-accent transition-colors hover:text-eyebrow focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent";
 
 export default function ProjectCard({ project }: ProjectCardProps) {
   return (
@@ -39,6 +42,30 @@ export default function ProjectCard({ project }: ProjectCardProps) {
           </p>
         </div>
       </Link>
+
+      <div className="flex gap-6 border border-t-0 border-border-strong bg-surface px-5 py-1">
+        <a
+          href={project.liveUrl}
+          target="_blank"
+          rel="noreferrer"
+          className={externalLinkClass}
+        >
+          {project.details ? "Live site" : "Live demo"}
+          <ExternalLink aria-hidden="true" className="size-4" />
+        </a>
+
+        {project.repositoryUrl && (
+          <a
+            href={project.repositoryUrl}
+            target="_blank"
+            rel="noreferrer"
+            className={externalLinkClass}
+          >
+            <Code2 aria-hidden="true" className="size-4" />
+            GitHub
+          </a>
+        )}
+      </div>
     </article>
   );
 }
