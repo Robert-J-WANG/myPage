@@ -17,9 +17,9 @@ export default function ProjectCard({ project }: ProjectCardProps) {
       <Link
         to={`/projects/${project.slug}`}
         aria-label={`View ${project.title} details`}
-        className="group grid aspect-[4/3] w-full max-w-[480px] grid-rows-[2fr_1fr] overflow-hidden rounded-t-xl border border-border-strong bg-surface focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent sm:h-[390px] sm:w-[520px] sm:max-w-none min-[68rem]:h-[360px] min-[68rem]:w-[480px]"
+        className="group grid w-full max-w-[480px] sm:grid-rows-[2fr_1fr] overflow-hidden rounded-t-xl border border-border-strong bg-surface focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent sm:h-[390px] sm:w-[520px] sm:max-w-none min-[68rem]:h-[360px] min-[68rem]:w-[480px]"
       >
-        <div className="relative min-h-0 overflow-hidden border-b border-border-strong bg-page">
+        <div className="relative aspect-[2/1] min-h-0 overflow-hidden border-b sm:aspect-auto border-border-strong bg-page">
           <img
             src={project.image}
             alt={`${project.title} interface preview`}
