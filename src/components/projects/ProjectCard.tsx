@@ -1,14 +1,15 @@
 import { Code2, ExternalLink, Eye } from "lucide-react";
 import { Link } from "react-router";
 
+import {
+  primaryLinkClass,
+  secondaryLinkClass,
+} from "@/components/projects/linkStyles";
 import type { Project } from "@/data/projects";
 
 type ProjectCardProps = {
   project: Project;
 };
-
-const externalLinkClass =
-  "inline-flex h-11 items-center gap-2 text-sm font-bold text-accent transition-colors hover:text-eyebrow focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent";
 
 export default function ProjectCard({ project }: ProjectCardProps) {
   return (
@@ -43,12 +44,12 @@ export default function ProjectCard({ project }: ProjectCardProps) {
         </div>
       </Link>
 
-      <div className="flex gap-6 border border-t-0 border-border-strong bg-surface px-5 py-1">
+      <div className="flex flex-wrap gap-4 border border-t-0 border-border-strong bg-surface px-5 py-4">
         <a
           href={project.liveUrl}
           target="_blank"
           rel="noreferrer"
-          className={externalLinkClass}
+          className={primaryLinkClass}
         >
           {project.details ? "Live site" : "Live demo"}
           <ExternalLink aria-hidden="true" className="size-4" />
@@ -59,7 +60,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
             href={project.repositoryUrl}
             target="_blank"
             rel="noreferrer"
-            className={externalLinkClass}
+            className={secondaryLinkClass}
           >
             <Code2 aria-hidden="true" className="size-4" />
             GitHub
